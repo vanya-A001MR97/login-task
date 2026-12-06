@@ -32,6 +32,7 @@ npm run serve
 Выполни команды из папки `login-form` в терминале с `nvm`.
 
 ```sh
+nvm install
 nvm use
 cd framework
 npm install
