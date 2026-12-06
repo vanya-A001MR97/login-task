@@ -29,7 +29,7 @@ npm run serve
 
 ### 3. React
 
-Выполни команды из папки `login-form` в терминале с `nvm`.
+Выполни команды из папки `login-task` в терминале с `nvm`.
 
 ```sh
 nvm install
